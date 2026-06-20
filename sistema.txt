@@ -1,0 +1,8 @@
+Comando whoami:
+Muestra el usuario actual del sistema.
+
+Comando systeminfo:
+Muestra información completa del sistema operativo, hardware, versión de Windows y configuración del equipo.
+
+Importancia:
+Permite conocer el entorno del sistema, útil para administración, soporte técnico y diagnóstico de problemas.
